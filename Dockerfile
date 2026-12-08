@@ -1,5 +1,10 @@
 FROM ubuntu:26.04
 
+# Paths for installations
+ENV CPATH="/usr/local/include"
+ENV LIBRARY_PATH="/usr/local/lib64:/usr/local/lib"
+ENV LD_LIBRARY_PATH="/usr/local/lib64:/usr/local/lib"
+
 # Path to Python environment to be created
 ARG PYENV=/usr/gwatpyenv
 
